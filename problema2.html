@@ -1,7 +1,7 @@
 
 <meta charset="UTF-8">
 <script>
-  // NOMES DOS INTEGRANTES DO GRUPO:
+  // NOMES DOS INTEGRANTES DO GRUPO: DAVI MARIANO, MARCO ANTHONYO.
 
   
   /* PROBLEMA 2:
@@ -14,12 +14,18 @@ colônia inicialmente com 30 bactérias.
 
 
 // Função
-
+function populacaoBacteriana(n, t){
+  const crescimento = (t / 2);
+  const populacaoFinal = n * (3 ** crescimento);
+  return populacaoFinal;
+}
 
 // Aplicação
-
+const aplicaF = populacaoBacteriana(30, 30);
 
 // Mostra resultado
+document.write(aplicaF);
 
 
 </script>
+ 
